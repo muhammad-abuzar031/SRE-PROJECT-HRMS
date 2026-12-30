@@ -1,0 +1,10 @@
+{
+  "description": "Manage employee records, attendance, leave, payroll, recruitment, and performance in one responsive HR platform for teams and HR professionals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
