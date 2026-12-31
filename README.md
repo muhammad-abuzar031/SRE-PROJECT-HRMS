@@ -1,4 +1,4 @@
-# 🏢 SRE PROJECT – HRMS
+#  SRE PROJECT – HRMS
 
 ### Human Resource Management System
 
@@ -6,7 +6,7 @@ A Human Resource Management System developed as part of our **Software Requireme
 
 The system supports employee management, department management, attendance, leave management, payroll-related features, and role-based access.
 
-## 🚀 Live Deployment
+##  Live Deployment
 
 **The HRMS website is deployed on Vercel.**
 
