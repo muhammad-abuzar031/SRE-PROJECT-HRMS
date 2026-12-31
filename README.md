@@ -10,19 +10,18 @@ The system supports employee management, department management, attendance, leav
 
 **The HRMS website is deployed on Vercel.**
 
+## 🌐 Live Deployment
+
 🌐 **[Click Here to Open Live HRMS Website](https://sre-project-hrms.vercel.app/)**
 
 ## 🔗 Project Links
 
 | Platform | Purpose | Link |
 |---|---|---|
-| 🎨 Figma | UI/UX Design | ([VIEW FIGMA HERE](https://www.figma.com/make/hIm5KWIjhSKqzUApVC641k/Build-HRMS-Prototype?code-node-id=0-6&p=f&t=PkSVG3UzzbgpQojj-0&fullscreen=1)) |
-| 📋 Jira | Requirements, Epics, User Stories & Tasks | [View Jira Board]((https://abuzarch.atlassian.net/jira/software/projects/HRMS/boards/2?filter=&groupBy=none)) |
-| 🐙 GitHub | Source Code & Version Control | [View Repository](https://github.com/muhammad-abuzar031/SRE-PROJECT-HRMS) |
+| 🎨 Figma | UI/UX Design | [VIEW FIGMA HERE](https://www.figma.com/make/hIm5KWIjhSKqzUApVC641k/Build-HRMS-Prototype?code-node-id=0-6&p=f&t=PkSVG3UzzbgpQojj-0&fullscreen=1) |
+| 📋 Jira | Requirements, Epics, User Stories & Tasks | [View Jira Board](https://abuzarch.atlassian.net/jira/software/projects/HRMS/boards/2?filter=&groupBy=none) |
 | ▲ Vercel | Hosting & Deployment | [View Vercel Project](https://vercel.com/muhammad-abuzar031/sre-project-hrms) |
 | 🌐 Live HRMS | Deployed Application | [Open Live Website](https://sre-project-hrms.vercel.app/) |
-
-## 🛠️ Technology Stack
 
 - **Frontend:** React, TypeScript, Vite
 - **Database:** Supabase PostgreSQL
